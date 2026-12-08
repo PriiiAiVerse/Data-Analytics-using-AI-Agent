@@ -84,7 +84,7 @@ Data-Analytics-AI-Agent/
 ```
 ## 📸 Screenshots
 
-![Dashboard View](screenshot/ss.png)
+![Dashboard View](screenshort/ss.png)
 
 
 This version demonstrates the complete end-to-end workflow on a local environment.
