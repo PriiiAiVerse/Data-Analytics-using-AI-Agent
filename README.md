@@ -34,25 +34,25 @@ Built with Python, FastAPI, Streamlit, and PostgreSQL, this agent serves as an e
 ```
 
 ┌────────────────────────────────────────┐
-│Frontend (UI)             │
-│Streamlit Application          │
+│Frontend (UI)                           │
+│Streamlit Application                   │
 └────────────────────────────────────────┘
-│
-▼
+                   │
+                   ▼
 ┌────────────────────────────────────────┐
-│Backend (API Layer)              │
-│FastAPI – Handles data flow & NLP SQL  │
+│Backend (API Layer)                     │
+│FastAPI – Handles data flow & NLP SQL   │
 └────────────────────────────────────────┘
-│
-▼
+                   │
+                   ▼
 ┌────────────────────────────────────────┐
-│Data Processing Engine           │
-│ETL Pipeline • Validation • Reporting  │
+│Data Processing Engine                  │
+│ETL Pipeline • Validation • Reporting   │
 └────────────────────────────────────────┘
-│
-▼
+                   │
+                   ▼
 ┌────────────────────────────────────────┐
-│PostgreSQL Database             │
+│PostgreSQL Database                     │
 │Structured Storage & Query Execution    │
 └────────────────────────────────────────┘
 
@@ -74,12 +74,11 @@ Data-Analytics-AI-Agent/
     ├── profiling.py
     ├── version_control.py
     └── visualization.py
-├── requirements.txt      #Project dependencies
 └── utils
     └── helpers.py         
 ├── .venv
 ├── .gitignore
-├── requirement.txt
+├── requirements.txt      #Project dependencies
 
 
 ```
@@ -99,13 +98,11 @@ Data-Analytics-AI-Agent/
 ## 📈 Future Enhancements
 
 - ☁️ Streamlit Cloud / GCP Deployment for scalable access.
-- 🧾 Role-Based Access Control (RBAC) for governed environments.
 - ⏱ Automated Scheduling & Reporting Pipelines.
 - 🗃 Integration with BigQuery or Hive for big-data scalability.
 
 ---
 
-## 📜 License
+## 📜 License This project is licensed under the MIT License — feel free to use, modify, and distribute.
 
-MIT License © 2025 David S.  
-Feel free to fork, contribute, or enhance this project.
+## 👤 Author : PriiiAiVerse
